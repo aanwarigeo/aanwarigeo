@@ -1,4 +1,4 @@
-I'm a civil engineer with a master's in water resources management (TH Köln, DAAD scholarship). I spent 3 years supervising flood-protection and water works on site, and I now work with flood and satellite data. The pinned repositories below show that data work, scripted so anyone can rerun it.
+I'm a civil engineer with a master's in water resources management (TH Köln, DAAD scholarship). I spent 3 years supervising flood-protection and water works on site, and I now work with flood and satellite data.
 
 <p align="center">
   <a href="https://github.com/aanwarigeo/Animated-Sentinel-1-SAR-Soil-Moisture-Map">
